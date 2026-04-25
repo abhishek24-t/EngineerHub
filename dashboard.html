@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Your Engineer Learning Hub Dashboard — Access premium courses and track your progress.">
+  <title>Dashboard — Engineer Learning Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar" id="dash-navbar">
+  <div class="navbar__inner">
+    <a href="index.html" class="navbar__logo" id="dash-logo">
+      <div class="navbar__logo-icon">🚀</div>
+      <span class="navbar__logo-text">Engineer<span>Hub</span></span>
+    </a>
+    <nav aria-label="Dashboard navigation">
+      <ul class="navbar__links">
+        <li><a href="index.html" id="dash-home-link">Home</a></li>
+        <li><a href="#courses" id="dash-courses-link">Courses</a></li>
+      </ul>
+    </nav>
+    <div class="navbar__actions">
+      <div style="display:flex;align-items:center;gap:8px;">
+        <span style="font-size:0.8rem;color:var(--text-secondary);font-weight:500;">admin</span>
+        <div style="width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,var(--accent-purple),var(--accent-pink));display:flex;align-items:center;justify-content:center;font-size:14px;">👤</div>
+      </div>
+      <button class="navbar__hamburger" id="dash-hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="dash-mobile-menu">
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="#courses">Courses</a></li>
+  </ul>
+</div>
+
+<!-- DASHBOARD HEADER -->
+<section class="dashboard-header">
+  <div class="dashboard-header__inner animate-fade-up">
+    <div class="dashboard-header__welcome">Premium Dashboard</div>
+    <h1 class="dashboard-header__title">Welcome to Premium Learning 💎</h1>
+    <p class="dashboard-header__desc">
+      You're logged in as <strong>admin</strong>. Access all courses, unlock premium chapters, and accelerate your engineering career.
+    </p>
+  </div>
+</section>
+
+<!-- STATS ROW -->
+<div class="stats-bar">
+  <div class="stat-item">
+    <div class="stat-item__value">3</div>
+    <div class="stat-item__label">Tracks Available</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-item__value">1</div>
+    <div class="stat-item__label">Premium Lock</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-item__value">18+</div>
+    <div class="stat-item__label">Study Resources</div>
+  </div>
+</div>
+
+<!-- COURSES GRID -->
+<section class="section" id="courses">
+  <div class="section__inner">
+    <span class="section__label">Your Learning Tracks</span>
+    <h2 class="section__heading animate-fade-up">All Courses</h2>
+
+    <div class="dashboard-grid animate-fade-up animate-fade-up--delay-1">
+
+      <!-- Web Dev -->
+      <a href="web.html" class="domain-card" id="dash-webdev">
+        <div class="domain-card__icon domain-card__icon--web">🌐</div>
+        <div class="domain-card__title">Web Development</div>
+        <div class="domain-card__desc">HTML · CSS · JavaScript — build from scratch.</div>
+        <div class="domain-card__arrow">Open Track →</div>
+      </a>
+
+      <!-- Cyber -->
+      <a href="cyber.html" class="domain-card" id="dash-cyber">
+        <div class="domain-card__icon domain-card__icon--cyber">🔐</div>
+        <div class="domain-card__title">Cyber Security</div>
+        <div class="domain-card__desc">Networking, Linux & Ethical Hacking. Premium advanced chapter included.</div>
+        <div class="domain-card__arrow">Open Track →</div>
+      </a>
+
+      <!-- DSA -->
+      <a href="dsa.html" class="domain-card" id="dash-dsa">
+        <div class="domain-card__icon domain-card__icon--dsa">📊</div>
+        <div class="domain-card__title">DSA with Java</div>
+        <div class="domain-card__desc">Arrays, Sorting & Data Structures. Interview-ready in weeks.</div>
+        <div class="domain-card__arrow">Open Track →</div>
+      </a>
+
+      <!-- Premium -->
+      <div class="premium-card animate-fade-up animate-fade-up--delay-2" id="dash-premium">
+        <div class="premium-card__icon">🔒</div>
+        <div class="premium-card__title">Advanced Hacking</div>
+        <div class="premium-card__desc">
+          Unlock advanced pentesting techniques, CTF walkthroughs, and real-world tools. Premium-only chapter.
+        </div>
+        <div class="premium-card__price">₹99 <span>one-time</span></div>
+        <button class="btn-lime" id="dash-unlock-btn" onclick="unlock()" style="margin: 0 auto;">
+          🔓 Unlock Now
+        </button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="section section--deep">
+  <div class="section__inner">
+    <span class="section__label">Study Overview</span>
+    <h2 class="section__heading">What To Work On Next</h2>
+
+    <div class="dashboard-panels">
+      <div class="panel-card">
+        <div class="panel-card__title">Recommended Weekly Plan</div>
+        <p class="panel-card__text">
+          Keep the pace light but consistent: finish one core lesson, one bonus lecture, and one hands-on task every week.
+        </p>
+        <ul class="panel-list">
+          <li>
+            <div>
+              <strong>Monday - Web Foundations</strong>
+              <span>Watch the HTML or CSS lesson and recreate one section from scratch.</span>
+            </div>
+            <span>1 hr</span>
+          </li>
+          <li>
+            <div>
+              <strong>Wednesday - Cyber Lab</strong>
+              <span>Review networking or Linux basics, then practice one command or one scan in a safe lab.</span>
+            </div>
+            <span>1 hr</span>
+          </li>
+          <li>
+            <div>
+              <strong>Saturday - DSA Drill</strong>
+              <span>Solve array or sorting questions and explain your approach before you code.</span>
+            </div>
+            <span>90 min</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="panel-card">
+        <div class="panel-card__title">Progress Snapshot</div>
+        <p class="panel-card__text">
+          Each course page now includes a clearer learning path and extra lecture queue, so it is easier to keep momentum.
+        </p>
+        <div class="course-progress" id="dashboard-progress">
+          <div class="course-progress__row">
+            <span>Web Dev</span>
+            <div class="course-progress__bar"><div class="course-progress__fill" id="prog-web" style="width: 0%;"></div></div>
+            <span id="prog-text-web">0%</span>
+          </div>
+          <div class="course-progress__row">
+            <span>Cyber</span>
+            <div class="course-progress__bar"><div class="course-progress__fill" id="prog-cyber" style="width: 0%;"></div></div>
+            <span id="prog-text-cyber">0%</span>
+          </div>
+          <div class="course-progress__row">
+            <span>DSA</span>
+            <div class="course-progress__bar"><div class="course-progress__fill" id="prog-dsa" style="width: 0%;"></div></div>
+            <span id="prog-text-dsa">0%</span>
+          </div>
+        </div>
+        <div class="pill-row">
+          <span class="pill">3 core tracks</span>
+          <span class="pill">Bonus lecture links</span>
+          <span class="pill">Premium cyber chapter</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <div class="footer__brand-logo">
+        <div class="footer__brand-icon">🚀</div>
+        <span class="footer__brand-name">Engineer<span>Hub</span></span>
+      </div>
+      <p class="footer__tagline">Your premium engineering learning dashboard.</p>
+    </div>
+    <div>
+      <div class="footer__col-title">Tracks</div>
+      <ul class="footer__links">
+        <li><a href="web.html">Web Development</a></li>
+        <li><a href="cyber.html">Cyber Security</a></li>
+        <li><a href="dsa.html">DSA with Java</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer__col-title">Account</div>
+      <ul class="footer__links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="login.html">Re-Login</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span class="footer__copyright">© 2026 <span>EngineerHub</span> — Made by Abhishek 💻</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

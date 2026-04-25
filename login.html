@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Login to Engineer Learning Hub — Access your dashboard and premium content.">
+  <title>Login — Engineer Learning Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar minimal -->
+<header class="navbar">
+  <div class="navbar__inner">
+    <a href="index.html" class="navbar__logo" id="login-nav-logo">
+      <div class="navbar__logo-icon">🚀</div>
+      <span class="navbar__logo-text">Engineer<span>Hub</span></span>
+    </a>
+    <div class="navbar__actions">
+      <a href="index.html" class="btn-glass" id="login-back-home" style="font-size: 0.8rem; padding: 8px 14px;">← Home</a>
+    </div>
+  </div>
+</header>
+
+<main class="auth-page" id="auth-main">
+  <div class="auth-container">
+
+    <div class="auth-logo animate-fade-up">
+      <a href="index.html">
+        <div class="auth-logo__icon">🚀</div>
+        <span class="auth-logo__name">Engineer<span>Hub</span></span>
+      </a>
+    </div>
+
+    <div class="auth-card animate-fade-up animate-fade-up--delay-1">
+      <h1 class="auth-card__title">Welcome back</h1>
+      <p class="auth-card__subtitle">Sign in to access your learning dashboard.</p>
+
+      <div class="auth-field">
+        <label for="user">Username</label>
+        <input
+          type="text"
+          id="user"
+          class="input-field"
+          placeholder="Enter your username"
+          autocomplete="username"
+          required
+        >
+      </div>
+
+      <div class="auth-field">
+        <label for="pass">Password</label>
+        <input
+          type="password"
+          id="pass"
+          class="input-field"
+          placeholder="Enter your password"
+          autocomplete="current-password"
+          required
+        >
+      </div>
+
+      <button
+        id="login-submit-btn"
+        class="btn-cta w-full mt-4"
+        style="justify-content: center;"
+        onclick="login()"
+      >
+        Sign In →
+      </button>
+
+      <p id="auth-msg" aria-live="polite"></p>
+
+      <p class="auth-hint">
+        Demo credentials: <code>admin</code> / <code>1234</code>
+      </p>
+    </div>
+
+    <div class="auth-hint mt-3 animate-fade-up animate-fade-up--delay-2">
+      Don't have an account? &nbsp;<a href="index.html" style="color: var(--accent-purple);">Explore free content →</a>
+    </div>
+
+  </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

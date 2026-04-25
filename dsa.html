@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn DSA with Java — Arrays, Sorting, and Data Structures on Engineer Learning Hub.">
+  <title>DSA with Java — Engineer Learning Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar" id="dsa-navbar">
+  <div class="navbar__inner">
+    <a href="index.html" class="navbar__logo" id="dsa-logo">
+      <div class="navbar__logo-icon">🚀</div>
+      <span class="navbar__logo-text">Engineer<span>Hub</span></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <ul class="navbar__links">
+        <li><a href="index.html#domains" id="dsa-nav-all">All Tracks</a></li>
+        <li><a href="web.html" id="dsa-nav-web">Web Dev</a></li>
+        <li><a href="cyber.html" id="dsa-nav-cyber">Cyber Security</a></li>
+      </ul>
+    </nav>
+    <div class="navbar__actions">
+      <a href="login.html" class="btn-primary" id="dsa-nav-login">Login</a>
+      <button class="navbar__hamburger" id="dsa-hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="dsa-mobile-menu">
+  <ul>
+    <li><a href="index.html#domains">All Tracks</a></li>
+    <li><a href="web.html">Web Dev</a></li>
+    <li><a href="cyber.html">Cyber Security</a></li>
+    <li><a href="login.html">Login</a></li>
+  </ul>
+</div>
+
+<!-- TOPIC HERO -->
+<section class="topic-hero" style="background: linear-gradient(180deg, var(--bg-deep) 0%, rgba(255,178,135,0.1) 100%); border-bottom:none;">
+  <div class="topic-hero__inner">
+    <a href="index.html#domains" class="topic-hero__back" id="dsa-back-btn">← Back to All Tracks</a>
+    <div class="topic-hero__tag" style="color:var(--accent-coral);border-color:rgba(255,178,135,0.35);background:rgba(255,178,135,0.08);">📊 DSA with Java</div>
+    <h1 class="topic-hero__title animate-fade-up">
+      Master Data Structures.<br><span style="color:var(--accent-coral);">Ace the Interview.</span>
+    </h1>
+    <p class="topic-hero__desc animate-fade-up animate-fade-up--delay-1">
+      Build a rock-solid foundation in Data Structures and Algorithms using Java. Learn arrays, sorting, and linked lists sequentially.
+    </p>
+
+    <div class="flex gap-3 flex-wrap mt-5 animate-fade-up animate-fade-up--delay-2">
+      <span style="display:inline-flex;align-items:center;gap:6px;padding:6px 14px;background:rgba(106,95,193,0.15);border:1px solid var(--bg-border);border-radius:100px;font-size:0.8rem;font-weight:600;color:var(--text-secondary);">
+        🎥 3 Video Lessons
+      </span>
+      <span style="display:inline-flex;align-items:center;gap:6px;padding:6px 14px;background:rgba(194,239,78,0.1);border:1px solid rgba(194,239,78,0.25);border-radius:100px;font-size:0.8rem;font-weight:600;color:var(--accent-lime);">
+        ✓ Free Track
+      </span>
+    </div>
+    <div class="pill-row" style="margin-top: 16px;">
+      <span class="pill">Learning path included</span>
+      <span class="pill">Bonus lecture queue</span>
+      <span class="pill">Interview-focused track</span>
+    </div>
+  </div>
+</section>
+
+<!-- LESSONS -->
+<section class="lessons-section">
+  <div class="lessons-inner">
+    <span class="section__label">Track Curriculum</span>
+    <h2 class="section__heading">Video Lessons</h2>
+
+    <div class="lessons-grid">
+      <!-- Java Basics -->
+      <div class="lesson-card animate-fade-up" id="dsa-lesson-java">
+        <div class="lesson-card__header">
+          <span class="lesson-card__step">Step 01</span>
+          <span class="lesson-card__duration">⏱ ~2.5 hr</span>
+        </div>
+        <div class="lesson-card__title">Java Basics for DSA</div>
+        <div style="padding: 0 18px 12px; color: var(--text-secondary); font-size: 0.88rem; line-height: 1.6;">
+          Cover Java syntax, loops, arrays, methods, and OOP basics so your DSA practice is not blocked by language confusion.
+        </div>
+        <div class="lesson-card__embed">
+          <iframe src="https://www.youtube.com/embed/eIrMbAQSU34"
+            title="Java Basics"
+            srcdoc="<style>*{padding:0;margin:0;overflow:hidden}html,body{height:100%}img,span{position:absolute;width:100%;top:0;bottom:0;margin:auto;object-fit:cover}span{height:1.5em;text-align:center;font:48px/1.5 sans-serif;color:white;text-shadow:0 0 0.5em black}</style><a href=https://www.youtube.com/embed/eIrMbAQSU34?autoplay=1><img src=https://img.youtube.com/vi/eIrMbAQSU34/hqdefault.jpg alt='Java Basics'><span>▶</span></a>"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen loading="lazy">
+          </iframe>
+        </div>
+        <div class="lesson-card__footer" style="display:flex; justify-content:space-between; align-items:center;">
+          <span style="font-size:0.8rem;color:var(--text-secondary);">Tags: <span style="color:var(--accent-coral);">Java · Syntax · OOP</span></span>
+          <label style="font-size:0.8rem;color:var(--text-secondary);display:flex;align-items:center;gap:6px;cursor:pointer;">
+            <input type="checkbox" class="progress-check" data-course="dsa" data-lesson="java" style="accent-color:var(--accent-coral);width:16px;height:16px;"> Completed
+          </label>
+        </div>
+      </div>
+
+      <!-- Arrays -->
+      <div class="lesson-card animate-fade-up animate-fade-up--delay-1" id="dsa-lesson-arrays">
+        <div class="lesson-card__header">
+          <span class="lesson-card__step">Step 02</span>
+          <span class="lesson-card__duration">⏱ ~1.5 hr</span>
+        </div>
+        <div class="lesson-card__title">Arrays & Time Complexity</div>
+        <div style="padding: 0 18px 12px; color: var(--text-secondary); font-size: 0.88rem; line-height: 1.6;">
+          Learn how arrays behave in memory, how to reason about Big O, and how interview questions evolve from these basics.
+        </div>
+        <div class="lesson-card__embed">
+          <iframe src="https://www.youtube.com/embed/QJNwK2uJyGs"
+            title="Arrays"
+            srcdoc="<style>*{padding:0;margin:0;overflow:hidden}html,body{height:100%}img,span{position:absolute;width:100%;top:0;bottom:0;margin:auto;object-fit:cover}span{height:1.5em;text-align:center;font:48px/1.5 sans-serif;color:white;text-shadow:0 0 0.5em black}</style><a href=https://www.youtube.com/embed/QJNwK2uJyGs?autoplay=1><img src=https://img.youtube.com/vi/QJNwK2uJyGs/hqdefault.jpg alt='Arrays'><span>▶</span></a>"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen loading="lazy">
+          </iframe>
+        </div>
+        <div class="lesson-card__footer" style="display:flex; justify-content:space-between; align-items:center;">
+          <span style="font-size:0.8rem;color:var(--text-secondary);">Tags: <span style="color:var(--accent-coral);">Arrays · Big O</span></span>
+          <label style="font-size:0.8rem;color:var(--text-secondary);display:flex;align-items:center;gap:6px;cursor:pointer;">
+            <input type="checkbox" class="progress-check" data-course="dsa" data-lesson="arrays" style="accent-color:var(--accent-coral);width:16px;height:16px;"> Completed
+          </label>
+        </div>
+      </div>
+
+      <!-- Sorting -->
+      <div class="lesson-card animate-fade-up animate-fade-up--delay-2" id="dsa-lesson-sorting">
+        <div class="lesson-card__header">
+          <span class="lesson-card__step">Step 03</span>
+          <span class="lesson-card__duration">⏱ ~2 hr</span>
+        </div>
+        <div class="lesson-card__title">Sorting Algorithms</div>
+        <div style="padding: 0 18px 12px; color: var(--text-secondary); font-size: 0.88rem; line-height: 1.6;">
+          Break sorting into intuition, implementation, and tradeoffs so you understand when each algorithm is actually useful.
+        </div>
+        <div class="lesson-card__embed">
+          <iframe src="https://www.youtube.com/embed/kgBjXUE_Nwc"
+            title="Sorting"
+            srcdoc="<style>*{padding:0;margin:0;overflow:hidden}html,body{height:100%}img,span{position:absolute;width:100%;top:0;bottom:0;margin:auto;object-fit:cover}span{height:1.5em;text-align:center;font:48px/1.5 sans-serif;color:white;text-shadow:0 0 0.5em black}</style><a href=https://www.youtube.com/embed/kgBjXUE_Nwc?autoplay=1><img src=https://img.youtube.com/vi/kgBjXUE_Nwc/hqdefault.jpg alt='Sorting'><span>▶</span></a>"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen loading="lazy">
+          </iframe>
+        </div>
+        <div class="lesson-card__footer" style="display:flex; justify-content:space-between; align-items:center;">
+          <span style="font-size:0.8rem;color:var(--text-secondary);">Tags: <span style="color:var(--accent-coral);">Sort · Merge · Quick</span></span>
+          <label style="font-size:0.8rem;color:var(--text-secondary);display:flex;align-items:center;gap:6px;cursor:pointer;">
+            <input type="checkbox" class="progress-check" data-course="dsa" data-lesson="sorting" style="accent-color:var(--accent-coral);width:16px;height:16px;"> Completed
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <!-- Curriculum -->
+    <div class="curriculum animate-fade-up animate-fade-up--delay-3">
+      <div class="curriculum__title">What You'll Learn</div>
+      <ul class="curriculum__list">
+        <li>Core Java concepts needed for technical interviews</li>
+        <li>Array manipulation and typical interview problems</li>
+        <li>Understanding Time and Space Complexity (Big O)</li>
+        <li>Implementing Bubble, Merge, and Quick Sort algorithms</li>
+      </ul>
+    </div>
+
+    <div class="curriculum animate-fade-up">
+      <div class="curriculum__title">Learning Path</div>
+      <div class="roadmap-grid">
+        <div class="roadmap-card">
+          <div class="roadmap-card__phase">Phase 01</div>
+          <div class="roadmap-card__title">Java Readiness</div>
+          <div class="roadmap-card__text">Get comfortable with the language first so logic problems are solved with clarity instead of syntax guessing.</div>
+          <ul class="roadmap-card__list">
+            <li>Review loops, methods, arrays, and classes</li>
+            <li>Practice input and output basics</li>
+            <li>Write small programs without tutorial help</li>
+          </ul>
+        </div>
+        <div class="roadmap-card">
+          <div class="roadmap-card__phase">Phase 02</div>
+          <div class="roadmap-card__title">Array Thinking</div>
+          <div class="roadmap-card__text">Arrays are the first serious pattern set in DSA, so spend time on traversal, indexing, and complexity.</div>
+          <ul class="roadmap-card__list">
+            <li>Solve search, reverse, and prefix problems</li>
+            <li>Track time and space tradeoffs</li>
+            <li>Use dry runs before writing code</li>
+          </ul>
+        </div>
+        <div class="roadmap-card">
+          <div class="roadmap-card__phase">Phase 03</div>
+          <div class="roadmap-card__title">Sorting Mastery</div>
+          <div class="roadmap-card__text">Sorting is where interview reasoning starts to click because you compare stability, complexity, and implementation cost.</div>
+          <ul class="roadmap-card__list">
+            <li>Implement bubble, merge, and quick sort</li>
+            <li>Explain average vs worst-case complexity</li>
+            <li>Recognize patterns hidden inside questions</li>
+          </ul>
+        </div>
+        <div class="roadmap-card">
+          <div class="roadmap-card__phase">Phase 04</div>
+          <div class="roadmap-card__title">Interview Drills</div>
+          <div class="roadmap-card__text">Build the habit of timed problem solving so knowledge turns into confident interview performance.</div>
+          <ul class="roadmap-card__list">
+            <li>Practice explaining your approach aloud</li>
+            <li>Review mistakes and rewrite cleaner solutions</li>
+            <li>Increase difficulty only after consistency</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="curriculum animate-fade-up">
+      <div class="curriculum__title">Bonus Lecture Queue</div>
+      <p class="section__sub" style="max-width: 760px;">
+        Use these lectures when you want more practice beyond the core videos, especially for interview prep and problem-solving repetition.
+      </p>
+      <div class="resource-grid">
+        <a class="resource-card" href="https://www.youtube.com/results?search_query=java+recursion+for+beginners+dsa" target="_blank" rel="noopener noreferrer">
+          <div class="resource-card__eyebrow">Bonus Lecture</div>
+          <div class="resource-card__title">Java Recursion for Beginners</div>
+          <div class="resource-card__text">Recursion shows up constantly in trees, backtracking, and divide-and-conquer problems, so it is worth learning early.</div>
+          <div class="resource-card__meta">Best after Java basics</div>
+        </a>
+        <a class="resource-card" href="https://www.youtube.com/results?search_query=sliding+window+two+pointers+java+dsa" target="_blank" rel="noopener noreferrer">
+          <div class="resource-card__eyebrow">Bonus Lecture</div>
+          <div class="resource-card__title">Sliding Window and Two Pointers</div>
+          <div class="resource-card__text">These are two of the highest-value array patterns for coding rounds and competitive problem solving.</div>
+          <div class="resource-card__meta">Best after arrays</div>
+        </a>
+        <a class="resource-card" href="https://www.youtube.com/results?search_query=linked+list+stack+queue+java+dsa+course" target="_blank" rel="noopener noreferrer">
+          <div class="resource-card__eyebrow">Bonus Lecture</div>
+          <div class="resource-card__title">Linked Lists, Stacks, and Queues</div>
+          <div class="resource-card__text">Extend the course into the next data structures so you can keep building toward interview readiness.</div>
+          <div class="resource-card__meta">Best after sorting</div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Sponsored -->
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <div class="footer__brand-logo">
+        <div class="footer__brand-icon">🚀</div>
+        <span class="footer__brand-name">Engineer<span>Hub</span></span>
+      </div>
+      <p class="footer__tagline">Curated roadmaps for serious engineers.</p>
+    </div>
+    <div>
+      <div class="footer__col-title">Other Tracks</div>
+      <ul class="footer__links">
+        <li><a href="web.html">Web Development</a></li>
+        <li><a href="cyber.html">Cyber Security</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer__col-title">Platform</div>
+      <ul class="footer__links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span class="footer__copyright">© 2026 <span>EngineerHub</span> — Made by Abhishek 💻</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

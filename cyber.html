@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn Cyber Security — Networking, Linux, Ethical Hacking. Advanced content unlockable for ₹99 on Engineer Learning Hub.">
+  <title>Cyber Security — Engineer Learning Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar" id="cyber-navbar">
+  <div class="navbar__inner">
+    <a href="index.html" class="navbar__logo" id="cyber-logo">
+      <div class="navbar__logo-icon">🚀</div>
+      <span class="navbar__logo-text">Engineer<span>Hub</span></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <ul class="navbar__links">
+        <li><a href="index.html#domains" id="cyber-nav-all">All Tracks</a></li>
+        <li><a href="web.html" id="cyber-nav-web">Web Dev</a></li>
+        <li><a href="dsa.html" id="cyber-nav-dsa">DSA</a></li>
+      </ul>
+    </nav>
+    <div class="navbar__actions">
+      <a href="login.html" class="btn-primary" id="cyber-nav-login">Login</a>
+      <button class="navbar__hamburger" id="cyber-hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="cyber-mobile-menu">
+  <ul>
+    <li><a href="index.html#domains">All Tracks</a></li>
+    <li><a href="web.html">Web Dev</a></li>
+    <li><a href="dsa.html">DSA</a></li>
+    <li><a href="login.html">Login</a></li>
+  </ul>
+</div>
+
+<!-- TOPIC HERO -->
+<section class="topic-hero" style="background: linear-gradient(180deg, var(--bg-deep) 0%, rgba(66,32,130,0.15) 100%); border-bottom:none;">
+  <div class="topic-hero__inner">
+    <a href="index.html#domains" class="topic-hero__back" id="cyber-back-btn">← Back to All Tracks</a>
+    <div class="topic-hero__tag" style="color:var(--accent-lime);border-color:rgba(194,239,78,0.35);background:rgba(194,239,78,0.08);">🔐 Cyber Security</div>
+    <h1 class="topic-hero__title animate-fade-up">
+      Hack. Defend.<br><span style="color:var(--accent-lime);">Repeat.</span>
+    </h1>
+    <p class="topic-hero__desc animate-fade-up animate-fade-up--delay-1">
+      From networking fundamentals to Linux commands to ethical hacking — a structured path into the world of cyber. Unlock advanced content for just ₹99.
+    </p>
+
+    <div class="flex gap-3 flex-wrap mt-5 animate-fade-up animate-fade-up--delay-2">
+      <span style="display:inline-flex;align-items:center;gap:6px;padding:6px 14px;background:rgba(106,95,193,0.15);border:1px solid var(--bg-border);border-radius:100px;font-size:0.8rem;font-weight:600;color:var(--text-secondary);">
+        🎥 3 Free Lessons
+      </span>
+      <span style="display:inline-flex;align-items:center;gap:6px;padding:6px 14px;background:rgba(194,239,78,0.1);border:1px solid rgba(194,239,78,0.25);border-radius:100px;font-size:0.8rem;font-weight:600;color:var(--accent-lime);">
+        🔒 1 Premium Chapter
+      </span>
+    </div>
+    <div class="pill-row" style="margin-top: 16px;">
+      <span class="pill">Learning path included</span>
+      <span class="pill">Bonus lecture queue</span>
+      <span class="pill">Premium unlock available</span>
+    </div>
+  </div>
+</section>
+
+<!-- LESSONS -->
+<section class="lessons-section">
+  <div class="lessons-inner">
+    <span class="section__label">Track Curriculum</span>
+    <h2 class="section__heading">Free Lessons</h2>
+
+    <div class="lessons-grid">
+      <!-- Networking -->
+      <div class="lesson-card animate-fade-up" id="cyber-lesson-net">
+        <div class="lesson-card__header">
+          <span class="lesson-card__step">Step 01</span>
+          <span class="lesson-card__duration">⏱ ~2 hr</span>
+        </div>
+        <div class="lesson-card__title">Networking Basics — IPs, Ports & Protocols</div>
+        <div style="padding: 0 18px 12px; color: var(--text-secondary); font-size: 0.88rem; line-height: 1.6;">
+          Understand networks from a security angle so scans, packet flow, ports, and services make sense before you touch tools.
+        </div>
+        <div class="lesson-card__embed">
+          <iframe src="https://www.youtube.com/embed/qiQR5rTSshw"
+            title="Networking Basics"
+            srcdoc="<style>*{padding:0;margin:0;overflow:hidden}html,body{height:100%}img,span{position:absolute;width:100%;top:0;bottom:0;margin:auto;object-fit:cover}span{height:1.5em;text-align:center;font:48px/1.5 sans-serif;color:white;text-shadow:0 0 0.5em black}</style><a href=https://www.youtube.com/embed/qiQR5rTSshw?autoplay=1><img src=https://img.youtube.com/vi/qiQR5rTSshw/hqdefault.jpg alt='Networking Basics'><span>▶</span></a>"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen loading="lazy">
+          </iframe>
+        </div>
+        <div class="lesson-card__footer" style="display:flex; justify-content:space-between; align-items:center;">
+          <span style="font-size:0.8rem;color:var(--text-secondary);">Tags: <span style="color:var(--accent-lime);">TCP/IP · DNS · Ports</span></span>
+          <label style="font-size:0.8rem;color:var(--text-secondary);display:flex;align-items:center;gap:6px;cursor:pointer;">
+            <input type="checkbox" class="progress-check" data-course="cyber" data-lesson="net" style="accent-color:var(--accent-lime);width:16px;height:16px;"> Completed
+          </label>
+        </div>
+      </div>
+
+      <!-- Linux -->
+      <div class="lesson-card animate-fade-up animate-fade-up--delay-1" id="cyber-lesson-linux">
+        <div class="lesson-card__header">
+          <span class="lesson-card__step">Step 02</span>
+          <span class="lesson-card__duration">⏱ ~1.5 hr</span>
+        </div>
+        <div class="lesson-card__title">Linux Basics — Your Hacker's OS</div>
+        <div style="padding: 0 18px 12px; color: var(--text-secondary); font-size: 0.88rem; line-height: 1.6;">
+          Build confidence in the terminal, file system, permissions, and shell commands that show up in nearly every cyber workflow.
+        </div>
+        <div class="lesson-card__embed">
+          <iframe src="https://www.youtube.com/embed/IVquJh3DXUA"
+            title="Linux Basics"
+            srcdoc="<style>*{padding:0;margin:0;overflow:hidden}html,body{height:100%}img,span{position:absolute;width:100%;top:0;bottom:0;margin:auto;object-fit:cover}span{height:1.5em;text-align:center;font:48px/1.5 sans-serif;color:white;text-shadow:0 0 0.5em black}</style><a href=https://www.youtube.com/embed/IVquJh3DXUA?autoplay=1><img src=https://img.youtube.com/vi/IVquJh3DXUA/hqdefault.jpg alt='Linux Basics'><span>▶</span></a>"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen loading="lazy">
+          </iframe>
+        </div>
+        <div class="lesson-card__footer" style="display:flex; justify-content:space-between; align-items:center;">
+          <span style="font-size:0.8rem;color:var(--text-secondary);">Tags: <span style="color:var(--accent-lime);">Linux · Terminal · Bash</span></span>
+          <label style="font-size:0.8rem;color:var(--text-secondary);display:flex;align-items:center;gap:6px;cursor:pointer;">
+            <input type="checkbox" class="progress-check" data-course="cyber" data-lesson="linux" style="accent-color:var(--accent-lime);width:16px;height:16px;"> Completed
+          </label>
+        </div>
+      </div>
+
+      <!-- Ethical Hacking -->
+      <div class="lesson-card animate-fade-up animate-fade-up--delay-2" id="cyber-lesson-hack">
+        <div class="lesson-card__header">
+          <span class="lesson-card__step">Step 03</span>
+          <span class="lesson-card__duration">⏱ ~2 hr</span>
+        </div>
+        <div class="lesson-card__title">Ethical Hacking Introduction</div>
+        <div style="padding: 0 18px 12px; color: var(--text-secondary); font-size: 0.88rem; line-height: 1.6;">
+          Learn the ethical hacking mindset, beginner recon flow, and how legal lab practice differs from real-world misuse.
+        </div>
+        <div class="lesson-card__embed">
+          <iframe src="https://www.youtube.com/embed/3Kq1MIfTWCE"
+            title="Ethical Hacking"
+            srcdoc="<style>*{padding:0;margin:0;overflow:hidden}html,body{height:100%}img,span{position:absolute;width:100%;top:0;bottom:0;margin:auto;object-fit:cover}span{height:1.5em;text-align:center;font:48px/1.5 sans-serif;color:white;text-shadow:0 0 0.5em black}</style><a href=https://www.youtube.com/embed/3Kq1MIfTWCE?autoplay=1><img src=https://img.youtube.com/vi/3Kq1MIfTWCE/hqdefault.jpg alt='Ethical Hacking'><span>▶</span></a>"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen loading="lazy">
+          </iframe>
+        </div>
+        <div class="lesson-card__footer" style="display:flex; justify-content:space-between; align-items:center;">
+          <span style="font-size:0.8rem;color:var(--text-secondary);">Tags: <span style="color:var(--accent-lime);">Hacking · Kali · CTF</span></span>
+          <label style="font-size:0.8rem;color:var(--text-secondary);display:flex;align-items:center;gap:6px;cursor:pointer;">
+            <input type="checkbox" class="progress-check" data-course="cyber" data-lesson="hack" style="accent-color:var(--accent-lime);width:16px;height:16px;"> Completed
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <!-- Curriculum -->
+    <div class="curriculum animate-fade-up animate-fade-up--delay-3">
+      <div class="curriculum__title">What You'll Learn</div>
+      <ul class="curriculum__list">
+        <li>IP addresses, subnets, and network protocols</li>
+        <li>Essential Linux terminal commands for security work</li>
+        <li>Ethical hacking mindset and basic tools (Nmap, Netcat)</li>
+        <li>Your first CTF challenge walkthrough</li>
+      </ul>
+    </div>
+
+    <div class="curriculum animate-fade-up">
+      <div class="curriculum__title">Learning Path</div>
+      <div class="roadmap-grid">
+        <div class="roadmap-card">
+          <div class="roadmap-card__phase">Phase 01</div>
+          <div class="roadmap-card__title">Network Awareness</div>
+          <div class="roadmap-card__text">Begin with ports, protocols, addressing, and traffic flow so later tools are grounded in first principles.</div>
+          <ul class="roadmap-card__list">
+            <li>Learn IPs, DNS, TCP, and UDP</li>
+            <li>Read how services expose attack surface</li>
+            <li>Map common network troubleshooting steps</li>
+          </ul>
+        </div>
+        <div class="roadmap-card">
+          <div class="roadmap-card__phase">Phase 02</div>
+          <div class="roadmap-card__title">Linux Operations</div>
+          <div class="roadmap-card__text">Move into the terminal next, because cyber labs, tooling, and automation rely on being comfortable in Linux.</div>
+          <ul class="roadmap-card__list">
+            <li>Navigate files, users, and permissions</li>
+            <li>Practice grep, cat, chmod, and curl</li>
+            <li>Read logs and automate repeatable tasks</li>
+          </ul>
+        </div>
+        <div class="roadmap-card">
+          <div class="roadmap-card__phase">Phase 03</div>
+          <div class="roadmap-card__title">Recon and Enumeration</div>
+          <div class="roadmap-card__text">Once the basics are stable, start observing systems methodically before trying to attack or exploit anything.</div>
+          <ul class="roadmap-card__list">
+            <li>Use Nmap and Netcat with purpose</li>
+            <li>Identify services and weak entry points</li>
+            <li>Document findings like a real analyst</li>
+          </ul>
+        </div>
+        <div class="roadmap-card">
+          <div class="roadmap-card__phase">Phase 04</div>
+          <div class="roadmap-card__title">Ethical Practice</div>
+          <div class="roadmap-card__text">Keep learning inside legal labs and CTFs so you develop skill, discipline, and professional judgment together.</div>
+          <ul class="roadmap-card__list">
+            <li>Work inside CTF and sandbox targets</li>
+            <li>Write notes for every lab session</li>
+            <li>Review remediation, not only exploitation</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="curriculum animate-fade-up">
+      <div class="curriculum__title">Bonus Lecture Queue</div>
+      <p class="section__sub" style="max-width: 760px;">
+        These extra lecture links help extend the free path with focused practice in labs, tooling, and defensive thinking.
+      </p>
+      <div class="resource-grid">
+        <a class="resource-card" href="https://www.youtube.com/results?search_query=wireshark+networking+basics+packet+analysis" target="_blank" rel="noopener noreferrer">
+          <div class="resource-card__eyebrow">Bonus Lecture</div>
+          <div class="resource-card__title">Wireshark and Packet Analysis Basics</div>
+          <div class="resource-card__text">Add packet-level visibility after networking fundamentals so protocols feel concrete instead of abstract.</div>
+          <div class="resource-card__meta">Best after networking</div>
+        </a>
+        <a class="resource-card" href="https://www.youtube.com/results?search_query=linux+for+hackers+beginner+course" target="_blank" rel="noopener noreferrer">
+          <div class="resource-card__eyebrow">Bonus Lecture</div>
+          <div class="resource-card__title">Linux for Hackers</div>
+          <div class="resource-card__text">Strengthen command-line habits with workflows that show up constantly in labs, shell access, and enumeration tasks.</div>
+          <div class="resource-card__meta">Best after Linux basics</div>
+        </a>
+        <a class="resource-card" href="https://www.youtube.com/results?search_query=ctf+walkthrough+beginner+ethical+hacking" target="_blank" rel="noopener noreferrer">
+          <div class="resource-card__eyebrow">Bonus Lecture</div>
+          <div class="resource-card__title">Beginner CTF Walkthroughs</div>
+          <div class="resource-card__text">See how recon, exploitation, and reporting fit together in a safe environment built for learning.</div>
+          <div class="resource-card__meta">Best after ethical hacking intro</div>
+        </a>
+      </div>
+    </div>
+
+    <!-- PREMIUM LOCK -->
+    <div style="margin-top: 64px;">
+      <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:24px;">
+        <div>
+          <span class="section__label" style="color:var(--accent-pink);">⭐ Premium Content</span>
+          <h2 class="section__heading" style="margin-top:6px;">Advanced Hacking 🔥</h2>
+        </div>
+      </div>
+
+      <!-- Locked state -->
+      <div id="cyber-locked" class="premium-card animate-fade-up animate-fade-up--delay-1">
+        <div class="premium-card__icon">🔒</div>
+        <div class="premium-card__title">Advanced Hacking Techniques</div>
+        <div class="premium-card__desc">
+          Penetration testing tools, privilege escalation, vulnerability scanning, real-world exploit demos — all in one locked chapter.
+        </div>
+        <div class="premium-card__price">₹99 <span>one-time unlock</span></div>
+        <div class="flex justify-center gap-3 flex-wrap">
+          <button id="cyber-unlock-btn" class="btn-lime" onclick="unlock()">🔓 Unlock for ₹99</button>
+          <a href="login.html" class="btn-glass">Login to Purchase</a>
+        </div>
+      </div>
+
+      <!-- Unlocked state -->
+      <div id="cyber-content" style="display:none;">
+        <div style="padding:8px 14px;background:rgba(194,239,78,0.1);border:1px solid rgba(194,239,78,0.3);border-radius:var(--r-md);display:inline-flex;align-items:center;gap:6px;font-size:0.8rem;font-weight:700;color:var(--accent-lime);text-transform:uppercase;letter-spacing:0.2px;margin-bottom:24px;">
+          ✓ Unlocked — Premium Content
+        </div>
+        <div class="lesson-card">
+          <div class="lesson-card__header">
+            <span class="lesson-card__step" style="background:rgba(250,127,170,0.1);border-color:rgba(250,127,170,0.3);color:var(--accent-pink);">Premium</span>
+            <span class="lesson-card__duration">⏱ ~3 hr</span>
+          </div>
+          <div class="lesson-card__title">Advanced Tools & Techniques 😈</div>
+          <div style="padding: 16px 18px 20px;">
+            <div class="code-block">
+              <div class="code-block__header">
+                <span class="code-block__dot code-block__dot--red"></span>
+                <span class="code-block__dot code-block__dot--amber"></span>
+                <span class="code-block__dot code-block__dot--green"></span>
+                <span class="code-block__filename">exploit.sh</span>
+              </div>
+              <div class="code-block__body">
+<span class="cm-comment"># Premium content unlocked!</span><br>
+<span class="cm-keyword">nmap</span> -sV -p- target.ip<br>
+<span class="cm-keyword">sqlmap</span> -u <span class="cm-string">"http://target/login"</span> --dbs<br>
+<span class="cm-keyword">msfconsole</span> -q -x <span class="cm-string">"use exploit/..."</span><br>
+<span class="cm-comment"># Stay ethical. Stay legal. 🔐</span>
+              </div>
+            </div>
+            <ul class="curriculum__list" style="margin-top:20px;">
+              <li>Nmap advanced scanning techniques</li>
+              <li>SQLMap for database enumeration</li>
+              <li>Metasploit framework basics</li>
+              <li>Privilege escalation on Linux</li>
+              <li>Full CTF walkthrough — HackTheBox style</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sponsored -->
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <div class="footer__brand-logo">
+        <div class="footer__brand-icon">🚀</div>
+        <span class="footer__brand-name">Engineer<span>Hub</span></span>
+      </div>
+      <p class="footer__tagline">Curated roadmaps for serious engineers.</p>
+    </div>
+    <div>
+      <div class="footer__col-title">Other Tracks</div>
+      <ul class="footer__links">
+        <li><a href="web.html">Web Development</a></li>
+        <li><a href="dsa.html">DSA with Java</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer__col-title">Platform</div>
+      <ul class="footer__links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span class="footer__copyright">© 2026 <span>EngineerHub</span> — Made by Abhishek 💻</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

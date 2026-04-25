@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn Web Development — HTML, CSS & JavaScript from scratch with curated video roadmaps on Engineer Learning Hub.">
+  <title>Web Development — Engineer Learning Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar" id="web-navbar">
+  <div class="navbar__inner">
+    <a href="index.html" class="navbar__logo" id="web-logo">
+      <div class="navbar__logo-icon">🚀</div>
+      <span class="navbar__logo-text">Engineer<span>Hub</span></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <ul class="navbar__links">
+        <li><a href="index.html#domains" id="web-nav-courses">All Tracks</a></li>
+        <li><a href="cyber.html" id="web-nav-cyber">Cyber Security</a></li>
+        <li><a href="dsa.html" id="web-nav-dsa">DSA</a></li>
+      </ul>
+    </nav>
+    <div class="navbar__actions">
+      <a href="login.html" class="btn-primary" id="web-nav-login">Login</a>
+      <button class="navbar__hamburger" id="web-hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="web-mobile-menu">
+  <ul>
+    <li><a href="index.html#domains">All Tracks</a></li>
+    <li><a href="cyber.html">Cyber Security</a></li>
+    <li><a href="dsa.html">DSA</a></li>
+    <li><a href="login.html">Login</a></li>
+  </ul>
+</div>
+
+<!-- TOPIC HERO -->
+<section class="topic-hero">
+  <div class="topic-hero__inner">
+    <a href="index.html#domains" class="topic-hero__back" id="web-back-btn">← Back to All Tracks</a>
+    <div class="topic-hero__tag">🌐 Web Development</div>
+    <h1 class="topic-hero__title animate-fade-up">
+      Build the Web.<br>One Line at a Time.
+    </h1>
+    <p class="topic-hero__desc animate-fade-up animate-fade-up--delay-1">
+      Start from zero — HTML structure, CSS styling, and JavaScript logic.
+      Three curated video lessons to get you shipping your first webpage.
+    </p>
+
+    <div class="flex gap-3 flex-wrap mt-5 animate-fade-up animate-fade-up--delay-2">
+      <span style="display:inline-flex;align-items:center;gap:6px;padding:6px 14px;background:rgba(106,95,193,0.15);border:1px solid var(--bg-border);border-radius:100px;font-size:0.8rem;font-weight:600;color:var(--text-secondary);">
+        🎥 3 Video Lessons
+      </span>
+      <span style="display:inline-flex;align-items:center;gap:6px;padding:6px 14px;background:rgba(194,239,78,0.1);border:1px solid rgba(194,239,78,0.25);border-radius:100px;font-size:0.8rem;font-weight:600;color:var(--accent-lime);">
+        ✓ Free Track
+      </span>
+    </div>
+    <div class="pill-row" style="margin-top: 16px;">
+      <span class="pill">Learning path included</span>
+      <span class="pill">Bonus lecture queue</span>
+    </div>
+  </div>
+</section>
+
+<!-- LESSONS -->
+<section class="lessons-section">
+  <div class="lessons-inner">
+    <span class="section__label">Track Curriculum</span>
+    <h2 class="section__heading">Video Lessons</h2>
+
+    <div class="lessons-grid">
+      <!-- HTML -->
+      <div class="lesson-card animate-fade-up" id="web-lesson-html">
+        <div class="lesson-card__header">
+          <span class="lesson-card__step">Step 01</span>
+          <span class="lesson-card__duration">⏱ ~1 hr</span>
+        </div>
+        <div class="lesson-card__title">HTML Basics — Structure of the Web</div>
+        <div style="padding: 0 18px 12px; color: var(--text-secondary); font-size: 0.88rem; line-height: 1.6;">
+          Learn semantic structure, forms, navigation, and page sections so every project starts with clean, readable markup.
+        </div>
+        <div class="lesson-card__embed">
+          <iframe src="https://www.youtube.com/embed/UB1O30fR-EE"
+            title="HTML Basics"
+            srcdoc="<style>*{padding:0;margin:0;overflow:hidden}html,body{height:100%}img,span{position:absolute;width:100%;top:0;bottom:0;margin:auto;object-fit:cover}span{height:1.5em;text-align:center;font:48px/1.5 sans-serif;color:white;text-shadow:0 0 0.5em black}</style><a href=https://www.youtube.com/embed/UB1O30fR-EE?autoplay=1><img src=https://img.youtube.com/vi/UB1O30fR-EE/hqdefault.jpg alt='HTML Basics'><span>▶</span></a>"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen loading="lazy">
+          </iframe>
+        </div>
+        <div class="lesson-card__footer" style="display:flex; justify-content:space-between; align-items:center;">
+          <span style="font-size:0.8rem;color:var(--text-secondary);">Tags: <span style="color:var(--accent-purple);">HTML · Markup · Semantic</span></span>
+          <label style="font-size:0.8rem;color:var(--text-secondary);display:flex;align-items:center;gap:6px;cursor:pointer;">
+            <input type="checkbox" class="progress-check" data-course="web" data-lesson="html" style="accent-color:var(--accent-purple);width:16px;height:16px;"> Completed
+          </label>
+        </div>
+      </div>
+
+      <!-- CSS -->
+      <div class="lesson-card animate-fade-up animate-fade-up--delay-1" id="web-lesson-css">
+        <div class="lesson-card__header">
+          <span class="lesson-card__step">Step 02</span>
+          <span class="lesson-card__duration">⏱ ~1.5 hr</span>
+        </div>
+        <div class="lesson-card__title">CSS Basics — Style Everything</div>
+        <div style="padding: 0 18px 12px; color: var(--text-secondary); font-size: 0.88rem; line-height: 1.6;">
+          Focus on layout, spacing, colors, typography, and responsive design patterns that make beginner projects feel production-ready.
+        </div>
+        <div class="lesson-card__embed">
+          <iframe src="https://www.youtube.com/embed/yfoY53QXEnI"
+            title="CSS Basics"
+            srcdoc="<style>*{padding:0;margin:0;overflow:hidden}html,body{height:100%}img,span{position:absolute;width:100%;top:0;bottom:0;margin:auto;object-fit:cover}span{height:1.5em;text-align:center;font:48px/1.5 sans-serif;color:white;text-shadow:0 0 0.5em black}</style><a href=https://www.youtube.com/embed/yfoY53QXEnI?autoplay=1><img src=https://img.youtube.com/vi/yfoY53QXEnI/hqdefault.jpg alt='CSS Basics'><span>▶</span></a>"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen loading="lazy">
+          </iframe>
+        </div>
+        <div class="lesson-card__footer" style="display:flex; justify-content:space-between; align-items:center;">
+          <span style="font-size:0.8rem;color:var(--text-secondary);">Tags: <span style="color:var(--accent-purple);">CSS · Flexbox · Styling</span></span>
+          <label style="font-size:0.8rem;color:var(--text-secondary);display:flex;align-items:center;gap:6px;cursor:pointer;">
+            <input type="checkbox" class="progress-check" data-course="web" data-lesson="css" style="accent-color:var(--accent-purple);width:16px;height:16px;"> Completed
+          </label>
+        </div>
+      </div>
+
+      <!-- JS -->
+      <div class="lesson-card animate-fade-up animate-fade-up--delay-2" id="web-lesson-js">
+        <div class="lesson-card__header">
+          <span class="lesson-card__step">Step 03</span>
+          <span class="lesson-card__duration">⏱ ~2 hr</span>
+        </div>
+        <div class="lesson-card__title">JavaScript Basics — Logic & Interactivity</div>
+        <div style="padding: 0 18px 12px; color: var(--text-secondary); font-size: 0.88rem; line-height: 1.6;">
+          Connect your UI to real behavior with variables, events, conditions, DOM updates, and small interactive components.
+        </div>
+        <div class="lesson-card__embed">
+          <iframe src="https://www.youtube.com/embed/hdI2bqOjy3c"
+            title="JavaScript Basics"
+            srcdoc="<style>*{padding:0;margin:0;overflow:hidden}html,body{height:100%}img,span{position:absolute;width:100%;top:0;bottom:0;margin:auto;object-fit:cover}span{height:1.5em;text-align:center;font:48px/1.5 sans-serif;color:white;text-shadow:0 0 0.5em black}</style><a href=https://www.youtube.com/embed/hdI2bqOjy3c?autoplay=1><img src=https://img.youtube.com/vi/hdI2bqOjy3c/hqdefault.jpg alt='JavaScript Basics'><span>▶</span></a>"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen loading="lazy">
+          </iframe>
+        </div>
+        <div class="lesson-card__footer" style="display:flex; justify-content:space-between; align-items:center;">
+          <span style="font-size:0.8rem;color:var(--text-secondary);">Tags: <span style="color:var(--accent-purple);">JS · DOM · Events</span></span>
+          <label style="font-size:0.8rem;color:var(--text-secondary);display:flex;align-items:center;gap:6px;cursor:pointer;">
+            <input type="checkbox" class="progress-check" data-course="web" data-lesson="js" style="accent-color:var(--accent-purple);width:16px;height:16px;"> Completed
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <!-- Curriculum -->
+    <div class="curriculum animate-fade-up animate-fade-up--delay-3">
+      <div class="curriculum__title">What You'll Learn</div>
+      <ul class="curriculum__list">
+        <li>HTML document structure and semantic tags</li>
+        <li>CSS selectors, box model, Flexbox & Grid</li>
+        <li>JavaScript variables, functions & DOM manipulation</li>
+        <li>Building a complete static webpage from scratch</li>
+      </ul>
+    </div>
+
+    <div class="curriculum animate-fade-up">
+      <div class="curriculum__title">Learning Path</div>
+      <div class="roadmap-grid">
+        <div class="roadmap-card">
+          <div class="roadmap-card__phase">Phase 01</div>
+          <div class="roadmap-card__title">Markup Foundation</div>
+          <div class="roadmap-card__text">Start with structure before styling so your pages stay accessible, easier to debug, and easier to extend later.</div>
+          <ul class="roadmap-card__list">
+            <li>Build semantic layouts and navigation</li>
+            <li>Create forms, sections, and content blocks</li>
+            <li>Practice clean naming and readable markup</li>
+          </ul>
+        </div>
+        <div class="roadmap-card">
+          <div class="roadmap-card__phase">Phase 02</div>
+          <div class="roadmap-card__title">Responsive Styling</div>
+          <div class="roadmap-card__text">Add CSS once the skeleton is stable and focus on mobile-first spacing, reusable sections, and visual consistency.</div>
+          <ul class="roadmap-card__list">
+            <li>Use Flexbox and Grid for layout</li>
+            <li>Create button, card, and section patterns</li>
+            <li>Test on desktop, tablet, and mobile widths</li>
+          </ul>
+        </div>
+        <div class="roadmap-card">
+          <div class="roadmap-card__phase">Phase 03</div>
+          <div class="roadmap-card__title">Interactive UI</div>
+          <div class="roadmap-card__text">Once the page looks right, layer JavaScript on top to handle interactions instead of rebuilding the whole interface.</div>
+          <ul class="roadmap-card__list">
+            <li>Capture clicks, inputs, and form events</li>
+            <li>Update text, state, and classes dynamically</li>
+            <li>Build counters, tabs, and toggles</li>
+          </ul>
+        </div>
+        <div class="roadmap-card">
+          <div class="roadmap-card__phase">Phase 04</div>
+          <div class="roadmap-card__title">Project Shipping</div>
+          <div class="roadmap-card__text">Turn tutorials into portfolio pieces by combining structure, design, and interaction into one complete web project.</div>
+          <ul class="roadmap-card__list">
+            <li>Build a landing page or mini dashboard</li>
+            <li>Refine copy, spacing, and responsiveness</li>
+            <li>Publish and share your finished work</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="curriculum animate-fade-up">
+      <div class="curriculum__title">Bonus Lecture Queue</div>
+      <p class="section__sub" style="max-width: 760px;">
+        These extra lecture links help you go deeper after the core videos without overwhelming the main learning path.
+      </p>
+      <div class="resource-grid">
+        <a class="resource-card" href="https://www.youtube.com/results?search_query=html+forms+semantic+tags+accessibility" target="_blank" rel="noopener noreferrer">
+          <div class="resource-card__eyebrow">Bonus Lecture</div>
+          <div class="resource-card__title">HTML Forms, Semantics, and Accessibility</div>
+          <div class="resource-card__text">Use this after Step 01 to tighten your understanding of labels, landmarks, inputs, and accessible structure.</div>
+          <div class="resource-card__meta">Best after HTML basics</div>
+        </a>
+        <a class="resource-card" href="https://www.youtube.com/results?search_query=flexbox+grid+responsive+design+full+course" target="_blank" rel="noopener noreferrer">
+          <div class="resource-card__eyebrow">Bonus Lecture</div>
+          <div class="resource-card__title">Flexbox, Grid, and Responsive Layouts</div>
+          <div class="resource-card__text">Strengthen your layout skills so cards, sections, and navigation work cleanly across screen sizes.</div>
+          <div class="resource-card__meta">Best after CSS basics</div>
+        </a>
+        <a class="resource-card" href="https://www.youtube.com/results?search_query=javascript+dom+projects+beginner+course" target="_blank" rel="noopener noreferrer">
+          <div class="resource-card__eyebrow">Bonus Lecture</div>
+          <div class="resource-card__title">Beginner DOM Projects</div>
+          <div class="resource-card__text">Practice interactivity through counters, tabs, theme toggles, and small projects that make JavaScript stick.</div>
+          <div class="resource-card__meta">Best after JavaScript basics</div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Next CTA -->
+    <div style="margin-top: 48px; padding: 32px; background: rgba(106,95,193,0.08); border: 1px solid var(--bg-border); border-radius: var(--r-lg); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px;">
+      <div>
+        <div style="font-size:0.75rem;font-weight:700;text-transform:uppercase;letter-spacing:0.2px;color:var(--accent-lime);margin-bottom:6px;">Next Track</div>
+        <div style="font-size:1.1rem;font-weight:600;">Ready for Cyber Security?</div>
+      </div>
+      <a href="cyber.html" class="btn-primary" id="web-next-track-btn">Cyber Security →</a>
+    </div>
+
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <div class="footer__brand-logo">
+        <div class="footer__brand-icon">🚀</div>
+        <span class="footer__brand-name">Engineer<span>Hub</span></span>
+      </div>
+      <p class="footer__tagline">Curated roadmaps for serious engineers.</p>
+    </div>
+    <div>
+      <div class="footer__col-title">Other Tracks</div>
+      <ul class="footer__links">
+        <li><a href="cyber.html">Cyber Security</a></li>
+        <li><a href="dsa.html">DSA with Java</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer__col-title">Platform</div>
+      <ul class="footer__links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span class="footer__copyright">© 2026 <span>EngineerHub</span> — Made by Abhishek 💻</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

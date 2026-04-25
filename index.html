@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Engineer Learning Hub — Learn Web Dev, Cyber Security & DSA with structured roadmaps and curated video content.">
+  <title>Engineer Learning Hub — Learn. Build. Earn.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ═══════════════════════════════════
+     NAVBAR
+═══════════════════════════════════ -->
+<header class="navbar" id="navbar">
+  <div class="navbar__inner">
+    <a href="index.html" class="navbar__logo" id="nav-logo">
+      <div class="navbar__logo-icon">🚀</div>
+      <span class="navbar__logo-text">Engineer<span>Hub</span></span>
+    </a>
+
+    <nav aria-label="Main navigation">
+      <ul class="navbar__links" id="nav-links">
+        <li><a href="#domains" id="nav-courses">Courses</a></li>
+        <li><a href="#features" id="nav-features">Features</a></li>
+        <li><a href="#stats" id="nav-stats">Stats</a></li>
+      </ul>
+    </nav>
+
+    <div class="navbar__actions">
+      <a href="login.html" class="btn-primary" id="nav-login-btn">Login</a>
+      <button class="navbar__hamburger" id="hamburger-btn" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobile-menu">
+  <ul>
+    <li><a href="#domains" id="mob-courses">Courses</a></li>
+    <li><a href="#features" id="mob-features">Features</a></li>
+    <li><a href="#stats" id="mob-stats">Stats</a></li>
+    <li><a href="login.html" id="mob-login">Login</a></li>
+  </ul>
+</div>
+
+<!-- ═══════════════════════════════════
+     HERO
+═══════════════════════════════════ -->
+<section class="hero" id="hero">
+  <div class="hero__inner">
+    <div class="hero__badge animate-fade-up">
+      ✦ &nbsp;Free + Premium Learning Platform
+    </div>
+
+    <h1 class="hero__title animate-fade-up animate-fade-up--delay-1">
+      Code Smarter.<br>
+      <span class="accent-lime">Build Things.</span><br>
+      <span class="accent-pink">Break Records.</span>
+    </h1>
+
+    <p class="hero__subtitle animate-fade-up animate-fade-up--delay-2">
+      Structured video roadmaps for Web Development, Cyber Security,
+      and DSA — designed for engineers who want results, not filler.
+    </p>
+
+    <div class="hero__actions animate-fade-up animate-fade-up--delay-3">
+      <a href="#domains" class="btn-cta" id="hero-start-btn">Start Learning →</a>
+      <a href="login.html" class="btn-glass" id="hero-login-btn">Access Premium</a>
+    </div>
+
+    <!-- Inline code snippet for developer flavor -->
+    <div class="animate-fade-up animate-fade-up--delay-4" style="margin-top: 56px; max-width: 520px; margin-left: auto; margin-right: auto;">
+      <div class="code-block">
+        <div class="code-block__header">
+          <span class="code-block__dot code-block__dot--red"></span>
+          <span class="code-block__dot code-block__dot--amber"></span>
+          <span class="code-block__dot code-block__dot--green"></span>
+          <span class="code-block__filename">roadmap.js</span>
+        </div>
+        <div class="code-block__body">
+<span class="cm-keyword">const</span> <span class="cm-var">roadmap</span> = {<br>
+&nbsp;&nbsp;<span class="cm-var">webDev</span>: [<span class="cm-string">"HTML"</span>, <span class="cm-string">"CSS"</span>, <span class="cm-string">"JavaScript"</span>],<br>
+&nbsp;&nbsp;<span class="cm-var">cyber</span>: [<span class="cm-string">"Networking"</span>, <span class="cm-string">"Linux"</span>, <span class="cm-string">"Hacking"</span>],<br>
+&nbsp;&nbsp;<span class="cm-var">dsa</span>: [<span class="cm-string">"Arrays"</span>, <span class="cm-string">"Trees"</span>, <span class="cm-string">"Graphs"</span>],<br>
+&nbsp;&nbsp;<span class="cm-fn">start</span>: () =&gt; <span class="cm-lime">"🚀 Let's go!"</span><br>
+};
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__scroll-hint">
+      <div class="hero__scroll-line"></div>
+      Scroll to explore
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════
+     STATS BAR
+═══════════════════════════════════ -->
+<div class="stats-bar" id="stats">
+  <div class="stat-item">
+    <div class="stat-item__value">3+</div>
+    <div class="stat-item__label">Learning Tracks</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-item__value">18+</div>
+    <div class="stat-item__label">Learning Resources</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-item__value">100%</div>
+    <div class="stat-item__label">Free to Start</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-item__value">1</div>
+    <div class="stat-item__label">Premium Tier</div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════
+     DOMAINS
+═══════════════════════════════════ -->
+<section class="section" id="domains">
+  <div class="section__inner">
+    <span class="section__label">Explore Tracks</span>
+    <h2 class="section__heading">Choose Your Learning Path</h2>
+    <p class="section__sub">
+      Handpicked roadmaps with step-by-step video lessons. No fluff — just the skills that matter.
+    </p>
+
+    <div class="domain-grid">
+      <!-- Web Dev Card -->
+      <a href="web.html" class="domain-card" id="card-webdev">
+        <div class="domain-card__icon domain-card__icon--web">🌐</div>
+        <div class="domain-card__title">Web Development</div>
+        <div class="domain-card__desc">
+          Master HTML, CSS & JavaScript from scratch. Build real projects and land your first dev role.
+        </div>
+        <div class="domain-card__arrow">Explore Track →</div>
+      </a>
+
+      <!-- Cyber Card -->
+      <a href="cyber.html" class="domain-card" id="card-cyber">
+        <div class="domain-card__icon domain-card__icon--cyber">🔐</div>
+        <div class="domain-card__title">Cyber Security</div>
+        <div class="domain-card__desc">
+          Learn networking, Linux, and ethical hacking. Go from zero to your first CTF win.
+        </div>
+        <div class="domain-card__arrow">Explore Track →</div>
+      </a>
+
+      <!-- DSA Card -->
+      <a href="dsa.html" class="domain-card" id="card-dsa">
+        <div class="domain-card__icon domain-card__icon--dsa">📊</div>
+        <div class="domain-card__title">DSA with Java</div>
+        <div class="domain-card__desc">
+          Crack coding interviews with arrays, sorting, trees and graphs — all in Java.
+        </div>
+        <div class="domain-card__arrow">Explore Track →</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════
+     FEATURES
+═══════════════════════════════════ -->
+<section class="insight-band">
+  <div class="section__inner">
+    <span class="section__label">Learning Flow</span>
+    <h2 class="section__heading">A Clear Path, Not Just Random Videos</h2>
+    <p class="section__sub">
+      Every track includes core lectures, a learning roadmap, and bonus videos so learners know what to watch first and what to practice next.
+    </p>
+
+    <div class="insight-grid">
+      <div class="insight-card insight-card--accent">
+        <div class="insight-card__eyebrow">Step 01</div>
+        <div class="insight-card__title">Watch Core Lessons</div>
+        <div class="insight-card__text">Start with the main embedded videos on each course page so the path stays focused and beginner-friendly.</div>
+      </div>
+      <div class="insight-card">
+        <div class="insight-card__eyebrow">Step 02</div>
+        <div class="insight-card__title">Follow the Learning Path</div>
+        <div class="insight-card__text">Use the phase-by-phase roadmap inside each course to understand what comes after the current lesson.</div>
+      </div>
+      <div class="insight-card">
+        <div class="insight-card__eyebrow">Step 03</div>
+        <div class="insight-card__title">Use Bonus Lectures</div>
+        <div class="insight-card__text">Go deeper with focused lecture links for responsive layouts, Wireshark, recursion, and other key gaps.</div>
+      </div>
+      <div class="insight-card">
+        <div class="insight-card__eyebrow">Step 04</div>
+        <div class="insight-card__title">Build and Review</div>
+        <div class="insight-card__text">Finish each track by shipping a small project or solving problems repeatedly until the concepts stick.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--deep" id="features">
+  <div class="section__inner">
+    <span class="section__label">Why Engineer Hub</span>
+    <h2 class="section__heading">Everything You Need To Level Up</h2>
+    <p class="section__sub">
+      Built by engineers, for engineers. No filler courses, no tutorials that lead nowhere.
+    </p>
+
+    <div class="feature-grid">
+      <div class="feature-item">
+        <div class="feature-item__icon">🗺️</div>
+        <div class="feature-item__title">Structured Roadmaps</div>
+        <div class="feature-item__desc">Step-by-step tracks so you always know what to learn next — no more Googling "what to learn".</div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-item__icon">🎥</div>
+        <div class="feature-item__title">Curated Video Content</div>
+        <div class="feature-item__desc">Only the best YouTube tutorials, filtered and sequenced by topic — not random playlists.</div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-item__icon">🔓</div>
+        <div class="feature-item__title">Free + Premium Tiers</div>
+        <div class="feature-item__desc">Start free with core content. Unlock advanced chapters for just ₹99 — no subscription madness.</div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-item__icon">⚡</div>
+        <div class="feature-item__title">Fast Learning Path</div>
+        <div class="feature-item__desc">Achieve real skills in weeks, not years. Focused micro-lessons that respect your time.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════
+     BOTTOM CTA
+═══════════════════════════════════ -->
+<section class="section" style="text-align: center;">
+  <div class="section__inner">
+    <span class="section__label">Ready to start?</span>
+    <h2 class="section__heading" style="margin-top: 12px; margin-bottom: 12px;">
+      Your first line of code is waiting.
+    </h2>
+    <p class="section__sub" style="margin: 0 auto 32px;">
+      Pick a track, hit play, and start building. It's free to get started.
+    </p>
+    <div class="flex justify-center gap-3 flex-wrap">
+      <a href="#domains" class="btn-cta" id="cta-browse-btn">Browse All Tracks</a>
+      <a href="login.html" class="btn-primary" id="cta-login-btn">Login to Dashboard</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════
+     FOOTER
+═══════════════════════════════════ -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <div class="footer__brand-logo">
+        <div class="footer__brand-icon">🚀</div>
+        <span class="footer__brand-name">Engineer<span>Hub</span></span>
+      </div>
+      <p class="footer__tagline">
+        A curated learning platform for engineers who build things that matter.
+      </p>
+    </div>
+
+    <div>
+      <div class="footer__col-title">Tracks</div>
+      <ul class="footer__links">
+        <li><a href="web.html">Web Development</a></li>
+        <li><a href="cyber.html">Cyber Security</a></li>
+        <li><a href="dsa.html">DSA with Java</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <div class="footer__col-title">Platform</div>
+      <ul class="footer__links">
+        <li><a href="login.html">Login</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="#features">Features</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <span class="footer__copyright">© 2026 <span>EngineerHub</span> — Made by Abhishek 💻</span>
+    <span class="footer__copyright" style="color: var(--accent-lime);">Code breaks. Fix it faster.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
